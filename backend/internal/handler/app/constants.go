@@ -24,13 +24,13 @@ var (
 )
 
 const (
-	githubReleasesURL           = "https://api.github.com/repos/nasnet-community/nasnet-panel/releases?per_page=100"
-	githubReleaseByTagURL       = "https://api.github.com/repos/nasnet-community/nasnet-panel/releases/tags/"
+	githubReleasesURL           = "https://api.github.com/repos/yashar2004/nasnet-panel/releases?per_page=100"
+	githubReleaseByTagURL       = "https://api.github.com/repos/yashar2004/nasnet-panel/releases/tags/"
 	githubAPIPrefix             = "https://api.github.com/"
 	maxGitHubReleasePages       = 10
 	releaseListCacheTTL         = 5 * time.Minute
 	releaseFetchTimeout         = 30 * time.Second
-	appContainerImage           = "ghcr.io/nasnet-community/nasnet-panel"
+	appContainerImage           = "ghcr.io/yashar2004/nasnet-panel"
 	appUpdateContainerName      = "nasnet-panel-update"
 	appDatabaseMountList        = "nasnet-panel-database"
 	appDatabaseDir              = routeros.NasnetPanelDir + "/database"
