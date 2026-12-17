@@ -353,6 +353,7 @@ func watchNewContainerAndPromote(client *routeros.Client, releaseTag string, rec
 		RootDir:     rootDir,
 		RemoteImage: remoteImage,
 		MountLists:  mountLists,
+		EnvLists:    running.EnvLists,
 		Logging:     true,
 		StartOnBoot: false,
 	}); err != nil {
