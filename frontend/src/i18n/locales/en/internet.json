@@ -1,0 +1,134 @@
+{
+  "internet": {
+    "title": "Internet routing",
+    "description": "Live view of how clients reach the internet via WAN uplinks and VPN tunnels. Click a VPN tunnel to enable or disable it and set its failover role.",
+    "loadFailedTitle": "Failed to load Internet topology",
+    "loadFailedFallback": "Failed to load routing topology.",
+    "tunnelUpdated": "VPN tunnel updated",
+    "updateFailedTitle": "Update failed",
+    "updateFailedFallback": "Failed to update VPN tunnel.",
+    "topologyAria": "Routing topology",
+    "empty": "No routing topology configured for this router yet.",
+    "loading": "Loading topology…",
+    "legend": {
+      "activeLink": "Active link",
+      "configuredIdle": "Configured, idle",
+      "liveTraffic": "Live traffic",
+      "clickToToggle": "Click a VPN tunnel to set its role or toggle it"
+    },
+    "columns": {
+      "group": "Clients",
+      "router": "Router",
+      "wan": "WAN",
+      "vpn": "VPN",
+      "internet": "Internet"
+    },
+    "nodes": {
+      "clients": "Clients",
+      "router": "Router",
+      "internet": "Internet",
+      "configure": "Configure {{name}}"
+    },
+    "roles": {
+      "primary": "Primary",
+      "backup1": "Backup 1",
+      "backup2": "Backup 2",
+      "standby": "Standby"
+    },
+    "carriers": {
+      "starlink": "Starlink",
+      "hamrahAval": "Hamrah-e-Aval",
+      "irancell": "Irancell"
+    },
+    "vpnDialog": {
+      "title": "{{name}}",
+      "description": "Enable or disable this VPN tunnel and choose its failover role. Changes take effect immediately.",
+      "enabled": "Enabled",
+      "role": "Failover role",
+      "cancel": "Cancel",
+      "save": "Save",
+      "saving": "Saving…"
+    }
+  },
+  "wan": {
+    "loadInterfacesFailedTitle": "Failed to load interfaces",
+    "loadInterfacesFailedFallback": "Failed to load interfaces.",
+    "loadVpnFailedTitle": "Failed to load VPN",
+    "loadVpnFailedFallback": "Failed to load VPN clients.",
+    "loadWansFailedFallback": "Failed to load WAN links.",
+    "table": {
+      "name": "Name",
+      "type": "Type",
+      "statusDisabled": "disabled",
+      "moveTitle": "Move {{name}}",
+      "moveAria": "move {{name}}",
+      "address": "Address",
+      "gateway": "Gateway",
+      "status": "Status",
+      "dhcp": "DHCP",
+      "static": "Static",
+      "statusUp": "Connected",
+      "statusConnecting": "Connecting",
+      "statusNoLink": "No link",
+      "statusUnknown": "Unknown",
+      "editTitle": "Edit {{name}}",
+      "freeTitle": "Free {{name}}",
+      "loadFailed": "Couldn't load WAN links: {{error}}"
+    },
+    "section": {
+      "missingCredsTitle": "Missing router credentials",
+      "missingCredsDescription": "Reconnect to the router and try again.",
+      "assignFailedFallback": "Failed to assign interface.",
+      "moveFailedTitle": "Failed to move uplink",
+      "change": "Change",
+      "move": "Move",
+      "moving": "Moving…",
+      "continue": "Continue",
+      "editTitle": "Edit {{name}}",
+      "free": "Free",
+      "freeConfirmTitle": "Free WAN interface",
+      "freeConfirmDescription": "\"{{name}}\" stops being a WAN link and its port returns to the LAN.",
+      "freeFailedTitle": "Failed to free WAN interface",
+      "freeFailedFallback": "Failed to free the interface.",
+      "freed": "\"{{name}}\" returned to the LAN"
+    },
+    "foreign": {
+      "title": "Foreign / Starlink",
+      "description": "Interfaces tagged as the foreign (Starlink) uplink.",
+      "empty": "No Starlink uplinks yet",
+      "changeFailedTitle": "Failed to change Starlink uplink",
+      "changed": "Starlink uplink changed",
+      "dialogTitle": "Change Starlink uplink",
+      "moveLabel": "Move {{name}} to Domestic",
+      "moved": "Moved \"{{name}}\" to Domestic",
+      "confirmTitle": "Move to Domestic",
+      "confirmDescription": "\"{{name}}\" will become the Domestic uplink. The Foreign section stays empty until you set it up again.",
+      "confirmDescriptionReplace": "\"{{name}}\" will become the Domestic uplink. The current Domestic uplink ({{current}}) will be removed and its port returned to the LAN. The Foreign section stays empty until you set it up again.",
+      "moveWirelessDescription": "Choose the Wi-Fi network that \"{{name}}\" should join as the Domestic uplink."
+    },
+    "domestic": {
+      "title": "Domestic",
+      "description": "Interfaces tagged as the domestic uplink.",
+      "empty": "No domestic uplinks yet",
+      "changeFailedTitle": "Failed to change domestic uplink",
+      "changed": "Domestic uplink changed",
+      "dialogTitle": "Change domestic uplink",
+      "moveLabel": "Move {{name}} to Foreign",
+      "moved": "Moved \"{{name}}\" to Foreign",
+      "confirmTitle": "Move to Foreign",
+      "confirmDescription": "\"{{name}}\" will become the Foreign uplink. The Domestic section stays empty until you set it up again.",
+      "confirmDescriptionReplace": "\"{{name}}\" will become the Foreign uplink. The current Foreign uplink ({{current}}) will be removed and its port returned to the LAN. The Domestic section stays empty until you set it up again.",
+      "moveWirelessDescription": "Choose the Wi-Fi network that \"{{name}}\" should join as the Foreign uplink."
+    },
+    "dialog": {
+      "cancel": "Cancel",
+      "save": "Save",
+      "saving": "Saving…",
+      "saveFailed": "Failed to save uplink.",
+      "foreignHeading": "Starlink WAN",
+      "foreignWireless": "Starlink wireless",
+      "domesticHeading": "Domestic WAN",
+      "domesticWireless": "Domestic wireless"
+    }
+  }
+}

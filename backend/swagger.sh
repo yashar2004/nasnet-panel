@@ -1,0 +1,1 @@
+cd /Users/yashar/GolandProjects/nasnet/nasnet-panel/backend && swag init -g cmd/api/main.go 2>&1 | tail -20

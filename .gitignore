@@ -1,0 +1,58 @@
+# Frontend/Monorepo
+node_modules/
+dist/
+!backend/internal/web/dist/
+!graphical-installer/frontend/dist/
+build/
+.cache/
+*.tsbuildinfo
+coverage/
+/playwright-report/
+/test-results/
+/playwright/.cache/
+/backend/docs/*
+.agents
+
+# Go Backend (backend/)
+tmp/
+build-log.txt
+_docs/
+backend/cmd/test/
+
+# Compiled binaries
+nasnet-backend
+nasnet-backend-api
+nasnet-panel
+nasnet-panel-slim
+backend/nasnet-panel
+backend/nasnet-panel-slim
+
+# Generated installer assets (copied from scripts/ at build time)
+graphical-installer/assets/nasnet-lan-baseline.rsc
+graphical-installer/*.syso
+
+# Environment files
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Go
+vendor/
+
+# Logs
+*.log
+
+# Test coverage
+*.out
+*.prof
+backend/data/
